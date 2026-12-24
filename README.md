@@ -14,7 +14,7 @@ Sercan Oto, servise gelen araçların kaydını tutabileceği, plaka veya şasi 
 
 - Plaka ve şasiyle arama, araç kartı ve servis geçmişi ekranlarını geliştirdim. Plaka değiştiğinde geçmişi şasi numarası üzerinden aynı araca bağlı tuttum.
 - Servis kayıtlarına tarih ve durum filtreleri ekledim.
-- Yerel SQLite veritabanı için tarihli USB yedekleme ve uygulama içinden geri yükleme akışını geliştirdim.
+- Yerel SQLite veritabanı kurdum ve tarihi otomatik pc den çeken USB yedekleme ve uygulama içinden geri yedek kaydını yükleme akışını geliştirdim.
 
 ![Örnek aracın şasi numarası, araç kartı ve bağlı servis geçmişi](gorseller/02-servis-gecmisi.png)
 
