@@ -4,11 +4,11 @@
 
 ![Sercan Oto kayıt ekranı, plaka ve şasi araması ile son servis kayıtları](gorseller/01-arac-sorgulama.png)
 
-## Benden ne istendi?
+## Benden ne istendi ?
 
 Sercan Oto, servise gelen araçların kaydını tutabileceği, plaka veya şasi numarasıyla önceki işlemleri bulabileceği bir sisteme ihtiyaç duyuyordu.
 
-## Ne geliştirdim?
+## Ne geliştirdim ?
 
 ### Araç ve servis kayıtları
 
@@ -33,18 +33,16 @@ Sercan Oto, servise gelen araçların kaydını tutabileceği, plaka veya şasi 
 
 ![Araç kartında kullanılan özel plaka görünümü](gorseller/07-ozel-plaka.png)
 
-### PIN, otomatik biçimlendirme ve sesle yazma
+### PIN, otomatik biçimlendirme ve sesle yazma özelliği
 
 - Uygulamaya dört haneli PIN ile giriş ve PIN değiştirme akışı ekledim.
 - Plaka, ad, soyad ve telefon numarası girişlerini otomatik biçimlendirdim. Böylece farklı şekillerde yazılan bilgiler kayıt ve arama ekranlarında tutarlı görünüyor.
 - Müşteri şikâyeti ve yapılan işlemler alanlarına Türkçe **Sesle Yaz** özelliği ekledim. Kullanıcı bu alanları konuşarak doldurabiliyor.
 
-## Ne teslim ettim?
+## Ne teslim ettim ? 
 
 Windows’ta başlatıcıyla açılan taşınabilir bir uygulama paketi ve kısa kullanım kılavuzu teslim ettim. Paket, işletmenin araç ve servis kayıtlarını kendi bilgisayarında tutmasına, servis raporu almasına ve kayıtları USB belleğe yedeklemesine imkân veriyor.
 
 ![Uygulamanın ürettiği örnek servis raporu](gorseller/03-ornek-servis-belgesi.png)
-
-*Ekranlar ve servis raporu kurgusal araç, müşteri ve işlem kayıtlarıyla hazırlanmıştır.*
 
 **Geliştirici:** Mertcan Özcan
