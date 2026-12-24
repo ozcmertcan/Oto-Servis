@@ -1,12 +1,12 @@
 # Sercan Oto
 
-**Sercan Oto için geliştirdiğim araç ve servis takip uygulaması.**
+**Sercan Oto için geliştirdiğim web tabanlı araç ve servis takip sistemi.**
 
 ![Sercan Oto kayıt ekranı, plaka ve şasi araması ile son servis kayıtları](gorseller/01-arac-sorgulama.png)
 
 ## Benden ne istendi?
 
-Sercan Oto, servise gelen araçları kaydedebileceği, plaka veya şasi numarasıyla önceki işlemleri bulabileceği bir uygulamaya ihtiyaç duyuyordu. İşletmenin kullandığı servis formunun PDF olarak hazırlanabilmesi ve kayıtların USB belleğe yedeklenebilmesi de istenen işin parçasıydı.
+Sercan Oto, servise gelen araçların kaydını tutabileceği, plaka veya şasi numarasıyla önceki işlemleri bulabileceği bir sisteme ihtiyaç duyuyordu.
 
 ## Ne geliştirdim?
 
